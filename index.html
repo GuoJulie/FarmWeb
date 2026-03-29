@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>农场官网 - FarmWeb</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* 原模板基础样式 */
+        .w-embed { display: block; }
+        .w-inline-block { display: inline-block; }
+        .w-script { display: none; }
+        .more-templates-badge-wrapper {
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 9991;
+            opacity: 0;
+            transform: translateY(11px) scale(0.9);
+        }
+        .more-templates-badge-wrapper.active {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        .more-templates-badge-wrapper.next {
+            opacity: 0.4;
+            transform: translateY(11px) scale(0.9);
+        }
+        .more-templates-badge-wrapper.active:hover {
+            transform: translateY(-3px) scale(1.02) translateX(-3px) rotate(1deg);
+        }
+        .more-templates-logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+        }
+        .more-templates-p {
+            margin: 0;
+            font-size: 12px;
+            color: #333;
+        }
+        .more-webflow-templates-sub {
+            font-weight: 600;
+            color: #2563eb;
+        }
+    </style>
+</head>
+<body>
+    <!-- 语言切换器 -->
+    <div class="language-switcher-container">
+        <button id="langToggle" class="lang-btn">EN</button>
+    </div>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">FarmWeb</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" data-en="Home" data-zh="首页">首页</a></li>
+                <li><a href="#about" data-en="About" data-zh="关于我们">关于我们</a></li>
+                <li><a href="#products" data-en="Products" data-zh="产品">产品</a></li>
+                <li><a href="#services" data-en="Services" data-zh="服务">服务</a></li>
+                <li><a href="#contact" data-en="Contact" data-zh="联系我们">联系我们</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 data-en="Welcome to Our Farm" data-zh="欢迎来到我们的农场">欢迎来到我们的农场</h1>
+            <p data-en="Fresh, organic produce straight from our fields to your table" data-zh="新鲜有机农产品，从我们的田间直接送到您的餐桌">新鲜有机农产品，从我们的田间直接送到您的餐桌</p>
+            <a href="#products" class="cta-btn" data-en="View Products" data-zh="查看产品">查看产品</a>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 data-en="About Our Farm" data-zh="关于我们的农场">关于我们的农场</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-en="We are a family-owned farm dedicated to producing the highest quality organic products. With over 20 years of experience, we have perfected the art of sustainable farming." data-zh="我们是一家家族经营的农场，致力于生产最高品质的有机产品。凭借20多年的经验，我们已经完善了可持续农业的艺术。">我们是一家家族经营的农场，致力于生产最高品质的有机产品。凭借20多年的经验，我们已经完善了可持续农业的艺术。</p>
+                    <p data-en="Our mission is to provide healthy, nutritious food while protecting the environment for future generations." data-zh="我们的使命是提供健康、营养的食物，同时为后代保护环境。">我们的使命是提供健康、营养的食物，同时为后代保护环境。</p>
+                </div>
+                <div class="about-image">
+                    <div class="placeholder-image">农场图片</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品展示 -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 data-en="Our Products" data-zh="我们的产品">我们的产品</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">蔬菜</div>
+                    <h3 data-en="Fresh Vegetables" data-zh="新鲜蔬菜">新鲜蔬菜</h3>
+                    <p data-en="Organic vegetables grown with care" data-zh="精心种植的有机蔬菜">精心种植的有机蔬菜</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">水果</div>
+                    <h3 data-en="Seasonal Fruits" data-zh="时令水果">时令水果</h3>
+                    <p data-en="Fresh fruits harvested at peak ripeness" data-zh="在最佳成熟期收获的新鲜水果">在最佳成熟期收获的新鲜水果</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">乳制品</div>
+                    <h3 data-en="Dairy Products" data-zh="乳制品">乳制品</h3>
+                    <p data-en="Farm-fresh dairy from happy cows" data-zh="来自快乐奶牛的农场新鲜乳制品">来自快乐奶牛的农场新鲜乳制品</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务 -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 data-en="Our Services" data-zh="我们的服务">我们的服务</h2>
+            <div class="services-grid">
+                <div class="service-item">
+                    <h3 data-en="Farm Tours" data-zh="农场参观">农场参观</h3>
+                    <p data-en="Experience farm life firsthand" data-zh="亲身体验农场生活">亲身体验农场生活</p>
+                </div>
+                <div class="service-item">
+                    <h3 data-en="Delivery Service" data-zh="配送服务">配送服务</h3>
+                    <p data-en="Fresh produce delivered to your door" data-zh="新鲜农产品送到您家门口">新鲜农产品送到您家门口</p>
+                </div>
+                <div class="service-item">
+                    <h3 data-en="Workshops" data-zh="工作坊">工作坊</h3>
+                    <p data-en="Learn about sustainable farming" data-zh="了解可持续农业">了解可持续农业</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 data-en="Contact Us" data-zh="联系我们">联系我们</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4 data-en="Address" data-zh="地址">地址</h4>
+                        <p data-en="123 Farm Road, Countryside" data-zh="乡村路123号">乡村路123号</p>
+                    </div>
+                    <div class="info-item">
+                        <h4 data-en="Phone" data-zh="电话">电话</h4>
+                        <p>+1 234 567 890</p>
+                    </div>
+                    <div class="info-item">
+                        <h4 data-en="Email" data-zh="邮箱">邮箱</h4>
+                        <p>info@farmweb.com</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" name="name" placeholder="您的姓名" data-en-placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="您的邮箱" data-en-placeholder="Your Email" required>
+                    <textarea name="message" placeholder="您的留言" data-en-placeholder="Your Message" required></textarea>
+                    <button type="submit" class="submit-btn" data-en="Send Message" data-zh="发送消息">发送消息</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 FarmWeb. <span data-en="All rights reserved" data-zh="保留所有权利">保留所有权利</span>.</p>
+        </div>
+    </footer>
+
+    <!-- 模板徽章 -->
+    <div class="more-templates-badge-wrapper">
+        <div class="more-templates-logo-wrapper">
+            <div class="more-templates-logo" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+        </div>
+        <div>
+            <p class="more-templates-p">Explore our collection of 200+ <span class="more-webflow-templates-sub">Premium Webflow Templates</span></p>
+        </div>
+    </div>
+    <div class="more-templates-badge-wrapper customization">
+        <div class="more-templates-logo-wrapper">
+            <div class="more-templates-logo customize" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+        </div>
+        <div>
+            <p class="more-templates-p">Need to customize this template?<span class="more-webflow-templates-sub">Hire our Webflow team</span>!</p>
+        </div>
+    </div>
+
+    <script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+    <script>
+        // 原模板动画效果
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.more-templates-badge-wrapper');
+            let currentIndex = 0;
+            const ANIMATION_INTERVAL = 8000; // 8 seconds
+
+            function updateCards() {
+                cards.forEach((card, index) => {       
+                    card.classList.remove('active', 'next');
+
+                    if (index === currentIndex) {      
+                        card.classList.add('active');  
+                    } else if (index === (currentIndex + 1) % cards.length) {
+                        card.classList.add('next');    
+                    }
+                });
+
+                currentIndex = (currentIndex + 1) % cards.length;
+            }
+
+            // Initial state
+            updateCards();
+
+            // Start the loop
+            setInterval(updateCards, ANIMATION_INTERVAL);
+        });
+    </script>
+</body>
+</html>
