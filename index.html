@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmWeb - 纯净自然 源自天然</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="#">
+                        <span class="logo-icon">🌾</span>
+                        <span class="logo-text">FarmWeb</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">首页</a></li>
+                    <li><a href="#about" class="nav-link">关于我们</a></li>
+                    <li><a href="#products" class="nav-link">产品</a></li>
+                    <li><a href="#services" class="nav-link">服务</a></li>
+                    <li><a href="#gallery" class="nav-link">相册</a></li>
+                    <li><a href="#contact" class="nav-link">联系我们</a></li>
+                </ul>
+                <div class="lang-switcher">
+                    <a href="#" class="lang-btn active" onclick="switchLang('zh')">中</a>
+                    <span class="lang-divider">|</span>
+                    <a href="#" class="lang-btn" onclick="switchLang('en')">EN</a>
+                </div>
+                <button class="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle" data-zh="有机农场 · 健康生活" data-en="Organic Farm · Healthy Living">有机农场 · 健康生活</span>
+                <h1 class="hero-title" data-zh="纯净自然<br>源自天然" data-en="Pure Nature<br>From the Source">纯净自然<br>源自天然</h1>
+                <p class="hero-description" data-zh="我们致力于为您提供最优质的有机农产品，让健康从餐桌开始，从农场到餐桌的每一步都充满关爱" data-en="We are committed to providing you with the highest quality organic agricultural products, starting health from your dining table">我们致力于为您提供最优质的有机农产品，让健康从餐桌开始，从农场到餐桌的每一步都充满关爱</p>
+                <a href="#about" class="btn btn-primary" data-zh="了解更多" data-en="Learn More">了解更多</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span data-zh="向下滚动" data-en="Scroll Down">向下滚动</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-zh="关于我们" data-en="About Us">关于我们</span>
+                <h2 class="section-title" data-zh="我们的农场故事" data-en="Our Farm Story">我们的农场故事</h2>
+                <p class="section-description" data-zh="我们是一家三代传承的家庭农场，致力于可持续农业和有机种植。我们相信，好的食物来自对土地的尊重和对自然的敬畏。" data-en="We are a three-generation family farm dedicated to sustainable agriculture and organic farming. We believe good food comes from respect for the land and reverence for nature.">我们是一家三代传承的家庭农场，致力于可持续农业和有机种植。我们相信，好的食物来自对土地的尊重和对自然的敬畏。</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span class="placeholder-icon">🌱</span>
+                        <span class="placeholder-text" data-zh="农场图片" data-en="Farm Image">农场图片</span>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label" data-zh="年经验" data-en="Years Experience">年经验</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-label" data-zh="有机产品" data-en="Organic Products">有机产品</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">5000+</span>
+                        <span class="stat-label" data-zh="满意客户" data-en="Happy Customers">满意客户</span>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="#products" class="btn btn-outline" data-zh="了解更多" data-en="Learn More">了解更多</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-zh="我们的产品" data-en="Our Products">我们的产品</span>
+                <h2 class="section-title" data-zh="新鲜有机农产品" data-en="Fresh Organic Produce">新鲜有机农产品</h2>
+                <p class="section-description" data-zh="从农场到餐桌，我们提供最新鲜的有机蔬菜、水果和农产品" data-en="From farm to table, we provide the freshest organic vegetables, fruits, and agricultural products">从农场到餐桌，我们提供最新鲜的有机蔬菜、水果和农产品</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder product-placeholder">
+                            <span class="placeholder-icon">🥬</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-zh="有机蔬菜" data-en="Organic Vegetables">有机蔬菜</h3>
+                        <p class="product-description" data-zh="新鲜采摘的有机蔬菜，富含维生素和矿物质" data-en="Freshly picked organic vegetables rich in vitamins and minerals">新鲜采摘的有机蔬菜，富含维生素和矿物质</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder product-placeholder">
+                            <span class="placeholder-icon">🍎</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-zh="新鲜水果" data-en="Fresh Fruits">新鲜水果</h3>
+                        <p class="product-description" data-zh="当季水果，自然成熟，甜美多汁" data-en="Seasonal fruits, naturally ripened, sweet and juicy">当季水果，自然成熟，甜美多汁</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder product-placeholder">
+                            <span class="placeholder-icon">🌾</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-zh="有机谷物" data-en="Organic Grains">有机谷物</h3>
+                        <p class="product-description" data-zh="优质有机谷物，营养丰富，健康之选" data-en="Premium organic grains, nutritious and healthy choice">优质有机谷物，营养丰富，健康之选</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder product-placeholder">
+                            <span class="placeholder-icon">🍯</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name" data-zh="蜂蜜产品" data-en="Honey Products">蜂蜜产品</h3>
+                        <p class="product-description" data-zh="纯天然蜂蜜，源自我们的养蜂场" data-en="Pure natural honey from our beekeeping farm">纯天然蜂蜜，源自我们的养蜂场</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="#services" class="btn btn-outline" data-zh="查看全部" data-en="View All">查看全部</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-zh="我们的服务" data-en="Our Services">我们的服务</span>
+                <h2 class="section-title" data-zh="为您提供的服务" data-en="Services For You">为您提供的服务</h2>
+                <p class="section-description" data-zh="我们提供多样化的农业服务，满足您的不同需求" data-en="We offer a variety of agricultural services to meet your different needs">我们提供多样化的农业服务，满足您的不同需求</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span>🚜</span>
+                    </div>
+                    <h3 class="service-title" data-zh="农场参观" data-en="Farm Tours">农场参观</h3>
+                    <p class="service-description" data-zh="欢迎来农场参观，体验田园生活" data-en="Welcome to visit the farm and experience rural life">欢迎来农场参观，体验田园生活</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span>📦</span>
+                    </div>
+                    <h3 class="service-title" data-zh="农产品配送" data-en="Produce Delivery">农产品配送</h3>
+                    <p class="service-description" data-zh="新鲜农产品配送到家，保证新鲜" data-en="Fresh produce delivered to your door, guaranteed fresh">新鲜农产品配送到家，保证新鲜</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span>💡</span>
+                    </div>
+                    <h3 class="service-title" data-zh="农业咨询" data-en="Agricultural Consulting">农业咨询</h3>
+                    <p class="service-description" data-zh="专业的农业技术咨询服务" data-en="Professional agricultural technical consulting services">专业的农业技术咨询服务</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <span>🌱</span>
+                    </div>
+                    <h3 class="service-title" data-zh="定制种植" data-en="Custom Farming">定制种植</h3>
+                    <p class="service-description" data-zh="根据您的需求定制种植方案" data-en="Customized farming solutions based on your needs">根据您的需求定制种植方案</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-zh="相册" data-en="Gallery">相册</span>
+                <h2 class="section-title" data-zh="农场美景" data-en="Farm Beauty">农场美景</h2>
+                <p class="section-description" data-zh="记录我们农场的美丽瞬间" data-en="Capturing beautiful moments of our farm">记录我们农场的美丽瞬间</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="image-placeholder gallery-placeholder">
+                        <span class="placeholder-icon">🖼️</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder gallery-placeholder">
+                        <span class="placeholder-icon">🖼️</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder gallery-placeholder">
+                        <span class="placeholder-icon">🖼️</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder gallery-placeholder">
+                        <span class="placeholder-icon">🖼️</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder gallery-placeholder">
+                        <span class="placeholder-icon">🖼️</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder gallery-placeholder">
+                        <span class="placeholder-icon">🖼️</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-zh="客户评价" data-en="Testimonials">客户评价</span>
+                <h2 class="section-title" data-zh="他们怎么说" data-en="What They Say">他们怎么说</h2>
+                <p class="section-description" data-zh="听听我们客户的真实反馈" data-en="Listen to real feedback from our customers">听听我们客户的真实反馈</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text" data-zh="这家农场的蔬菜真的很新鲜，味道特别好！" data-en="The vegetables from this farm are really fresh and taste especially good!">这家农场的蔬菜真的很新鲜，味道特别好！</p>
+                    <div class="testimonial-author">
+                        <span class="author-name" data-zh="张先生" data-en="Mr. Zhang">张先生</span>
+                        <span class="author-role" data-zh="忠实客户" data-en="Loyal Customer">忠实客户</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text" data-zh="孩子吃了这里的水果，再也不想吃超市买的了。" data-en="After my child ate the fruits here, he never wants to eat the ones from supermarkets anymore.">孩子吃了这里的水果，再也不想吃超市买的了。</p>
+                    <div class="testimonial-author">
+                        <span class="author-name" data-zh="李女士" data-en="Ms. Li">李女士</span>
+                        <span class="author-role" data-zh="妈妈" data-en="Mother">妈妈</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text" data-zh="农场环境很好，周末带孩子来参观非常棒。" data-en="The farm environment is great, it's wonderful to bring kids to visit on weekends.">农场环境很好，周末带孩子来参观非常棒。</p>
+                    <div class="testimonial-author">
+                        <span class="author-name" data-zh="王先生" data-en="Mr. Wang">王先生</span>
+                        <span class="author-role" data-zh="游客" data-en="Visitor">游客</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-zh="联系我们" data-en="Contact Us">联系我们</span>
+                <h2 class="section-title" data-zh="与我们取得联系" data-en="Get In Touch">与我们取得联系</h2>
+                <p class="section-description" data-zh="如有任何问题或需求，欢迎随时联系我们" data-en="If you have any questions or needs, please feel free to contact us">如有任何问题或需求，欢迎随时联系我们</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <h4 data-zh="地址" data-en="Address">地址</h4>
+                        <p data-zh="中国北京市朝阳区农场路123号" data-en="No. 123 Farm Road, Chaoyang District, Beijing, China">中国北京市朝阳区农场路123号</p>
+                    </div>
+                    <div class="contact-info-item">
+                        <h4 data-zh="电话" data-en="Phone">电话</h4>
+                        <p>+86 123 4567 8910</p>
+                    </div>
+                    <div class="contact-info-item">
+                        <h4 data-zh="邮箱" data-en="Email">邮箱</h4>
+                        <p>info@farmweb.com</p>
+                    </div>
+                    <div class="contact-info-item">
+                        <h4 data-zh="营业时间" data-en="Business Hours">营业时间</h4>
+                        <p data-zh="周一至周日 8:00 - 18:00" data-en="Monday - Sunday 8:00 - 18:00">周一至周日 8:00 - 18:00</p>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <input type="text" name="name" data-zh-placeholder="您的姓名" data-en-placeholder="Your Name" placeholder="您的姓名" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" data-zh-placeholder="电子邮箱" data-en-placeholder="Email Address" placeholder="电子邮箱" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" data-zh-placeholder="联系电话" data-en-placeholder="Phone Number" placeholder="联系电话">
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" data-zh-placeholder="留言内容" data-en-placeholder="Message" placeholder="留言内容" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" data-zh="发送消息" data-en="Send Message">发送消息</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">🌾</span>
+                    <span class="logo-text">FarmWeb</span>
+                </div>
+                <div class="footer-social">
+                    <span class="follow-text" data-zh="关注我们" data-en="Follow Us">关注我们</span>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 FarmWeb. <span data-zh="保留所有权利。" data-en="All rights reserved.">保留所有权利。</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let currentLang = 'zh';
+
+        function switchLang(lang) {
+            currentLang = lang;
+            
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            document.querySelectorAll('[data-zh]').forEach(el => {
+                el.innerHTML = el.getAttribute(`data-${lang}`);
+            });
+            
+            document.querySelectorAll('[data-zh-placeholder]').forEach(el => {
+                el.placeholder = el.getAttribute(`data-${lang}-placeholder`);
+            });
+            
+            document.documentElement.lang = lang;
+            
+            return false;
+        }
+
+        function handleSubmit(e) {
+            e.preventDefault();
+            const message = currentLang === 'zh' ? '消息已发送成功！我们会尽快与您联系。' : 'Message sent successfully! We will contact you soon.';
+            alert(message);
+            e.target.reset();
+        }
+    </script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
